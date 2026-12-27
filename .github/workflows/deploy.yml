@@ -49,7 +49,7 @@ jobs:
         run: npx --yes firebase-tools hosting:channel:deploy "$CHANNEL" --expires 1h --non-interactive
 
       - if: matrix.example == 'action-hosting-deploy'
-        uses: FirebaseExtended/action-hosting-deploy@v0.11.0
+        uses: FirebaseExtended/action-hosting-deploy@v0.12.0
         with:
           firebaseServiceAccount: ${{ steps.wif.outputs.credentials_json }}
           projectId: ${{ steps.wif.outputs.project_id }}
